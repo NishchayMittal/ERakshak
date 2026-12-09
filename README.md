@@ -4,6 +4,7 @@
   
   [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
   [![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-black?logo=vercel)](https://orionerakshak.vercel.app/)
+  [![Backend CI](https://github.com/NishchayMittal/ERakshak/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/NishchayMittal/ERakshak/actions/workflows/ci.yml)
   
   **Live Demo:** [orionerakshak.vercel.app](https://orionerakshak.vercel.app/) • **Demo Video:**  [Demo Video Link](https://youtu.be/ozIQ1pxAIW0) 
   <br>

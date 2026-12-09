@@ -28,7 +28,7 @@ jobs:
 
       - name: Run pytest with coverage
         env:
-          DATABASE_URL: sqlite:///:memory:
-          JWT_SECRET: ci-test-secret
+          DATABASE_URL: "sqlite:///:memory:"
+          JWT_SECRET: "ci-test-secret"
         run: |
           pytest --cov=backend/app --cov-report=term-missing -v

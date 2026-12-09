@@ -154,4 +154,5 @@ async def main():
             print(f"    {strat:20s} : {count} hits")
     print(f"\n{SEP}")
 
-asyncio.run(main())
+if __name__ == "__main__":
+    asyncio.run(main())

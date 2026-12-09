@@ -7,4 +7,5 @@ mock_pack = {
   "graph": {},
   "notes": []
 }
-print(generate_narrative(mock_pack))
+if __name__ == "__main__":
+    print(generate_narrative(mock_pack))
